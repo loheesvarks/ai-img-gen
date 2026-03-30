@@ -1,0 +1,11 @@
+__pycache__
+*.pyc
+.env
+venv/
+env/
+static/generated/*.png
+test_enhanced.py
+requirements.txt
+requirements_web.txt
+run.bat
+run_web.bat
